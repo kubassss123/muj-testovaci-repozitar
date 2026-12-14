@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jan Novák · Programátor</title>
+  <meta name="description" content="Webová vizitka programátora – dovednosti, projekty a reference.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ✏️ Všechny texty označené jako ukázkové si přepište podle sebe. -->
+
+  <header class="nav">
+    <a href="#" class="logo">&lt;jan.novak /&gt;</a>
+    <nav>
+      <a href="#o-mne">O mně</a>
+      <a href="#dovednosti">Dovednosti</a>
+      <a href="#projekty">Projekty</a>
+      <a href="#reference">Reference</a>
+      <a href="#kontakt" class="btn btn-small">Kontakt</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <p class="mono accent">$ whoami</p>
+      <h1>Jan Novák</h1>
+      <p class="lead">Full-stack vývojář, který staví rychlé, spolehlivé a&nbsp;přehledné webové aplikace.</p>
+      <div class="hero-actions">
+        <a href="#projekty" class="btn">Moje práce</a>
+        <a href="#kontakt" class="btn btn-ghost">Napište mi</a>
+      </div>
+      <ul class="stats">
+        <li><strong>5+</strong><span>let praxe</span></li>
+        <li><strong>30+</strong><span>dokončených projektů</span></li>
+        <li><strong>15</strong><span>spokojených klientů</span></li>
+      </ul>
+    </section>
+
+    <!-- O MNĚ -->
+    <section id="o-mne" class="section">
+      <h2><span class="mono accent">01.</span> O mně</h2>
+      <div class="about">
+        <p>Jsem programátor z&nbsp;Prahy se zaměřením na webový vývoj. Baví mě převádět složité požadavky na jednoduchá a&nbsp;udržovatelná řešení – od návrhu databáze přes API až po uživatelské rozhraní.</p>
+        <p>Pracuji pro firmy i&nbsp;jako freelancer. Zakládám si na čistém kódu, testech a&nbsp;otevřené komunikaci s&nbsp;klientem po celou dobu projektu.</p>
+      </div>
+    </section>
+
+    <!-- DOVEDNOSTI -->
+    <section id="dovednosti" class="section">
+      <h2><span class="mono accent">02.</span> Dovednosti</h2>
+      <div class="skills">
+        <div class="card">
+          <h3>Frontend</h3>
+          <ul class="tags"><li>JavaScript</li><li>TypeScript</li><li>React</li><li>Vue</li><li>HTML &amp; CSS</li></ul>
+        </div>
+        <div class="card">
+          <h3>Backend</h3>
+          <ul class="tags"><li>Node.js</li><li>Python</li><li>PHP</li><li>REST API</li><li>GraphQL</li></ul>
+        </div>
+        <div class="card">
+          <h3>Databáze &amp; DevOps</h3>
+          <ul class="tags"><li>PostgreSQL</li><li>MySQL</li><li>Docker</li><li>Git</li><li>CI/CD</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJEKTY -->
+    <section id="projekty" class="section">
+      <h2><span class="mono accent">03.</span> Vybrané projekty</h2>
+      <div class="projects">
+        <article class="card project">
+          <p class="mono muted">E-shop · 2025</p>
+          <h3>Rezervační systém pro fitness centrum</h3>
+          <p>Online rezervace lekcí, platby kartou a&nbsp;administrace pro trenéry. Snížil počet telefonických objednávek o&nbsp;70&nbsp;%.</p>
+          <ul class="tags small"><li>React</li><li>Node.js</li><li>PostgreSQL</li></ul>
+          <a href="#" class="link">Zobrazit projekt →</a>
+        </article>
+        <article class="card project">
+          <p class="mono muted">Interní nástroj · 2024</p>
+          <h3>Dashboard pro správu skladu</h3>
+          <p>Přehled zásob v&nbsp;reálném čase, automatické objednávky a&nbsp;export reportů pro účetnictví.</p>
+          <ul class="tags small"><li>Vue</li><li>Python</li><li>Docker</li></ul>
+          <a href="#" class="link">Zobrazit projekt →</a>
+        </article>
+        <article class="card project">
+          <p class="mono muted">Open source · 2024</p>
+          <h3>Knihovna pro validaci formulářů</h3>
+          <p>Lehká knihovna bez závislostí s&nbsp;podporou češtiny. Používá ji přes 1&nbsp;000 vývojářů.</p>
+          <ul class="tags small"><li>TypeScript</li><li>npm</li></ul>
+          <a href="#" class="link">GitHub →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- REFERENCE -->
+    <section id="reference" class="section">
+      <h2><span class="mono accent">04.</span> Reference</h2>
+      <p class="muted section-note">Ukázkové reference – nahraďte je skutečnými hodnoceními svých klientů (s&nbsp;jejich souhlasem).</p>
+      <div class="testimonials">
+        <figure class="card testimonial">
+          <blockquote>„Jan dodal aplikaci v&nbsp;termínu a&nbsp;předčil naše očekávání. Oceňuji hlavně jeho proaktivní přístup a&nbsp;srozumitelnou komunikaci.“</blockquote>
+          <figcaption>
+            <span class="avatar">PK</span>
+            <span><strong>Petra Králová</strong><br><span class="muted">jednatelka, FitStudio s.r.o.</span></span>
+          </figcaption>
+        </figure>
+        <figure class="card testimonial">
+          <blockquote>„Spolupráce byla bezproblémová. Kód je čistý, dobře zdokumentovaný a&nbsp;náš tým na něj mohl snadno navázat.“</blockquote>
+          <figcaption>
+            <span class="avatar">MD</span>
+            <span><strong>Martin Dvořák</strong><br><span class="muted">CTO, Logistika Plus a.s.</span></span>
+          </figcaption>
+        </figure>
+        <figure class="card testimonial">
+          <blockquote>„Spolehlivý vývojář, na kterého se dá obrátit i&nbsp;s&nbsp;urgentním problémem. Určitě budeme spolupracovat znovu.“</blockquote>
+          <figcaption>
+            <span class="avatar">LS</span>
+            <span><strong>Lucie Svobodová</strong><br><span class="muted">produktová manažerka, WebAgentura</span></span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section id="kontakt" class="section contact">
+      <h2><span class="mono accent">05.</span> Pojďme spolupracovat</h2>
+      <p class="lead">Máte projekt nebo nápad? Ozvěte se mi – odpovídám obvykle do 24 hodin.</p>
+      <a href="mailto:jan.novak@example.com" class="btn btn-big">jan.novak@example.com</a>
+      <ul class="socials">
+        <li><a href="https://github.com/kubassss123">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/">LinkedIn</a></li>
+        <li><a href="tel:+420000000000">+420 000 000 000</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="mono muted">© <span id="rok"></span> Jan Novák · Vytvořeno s&nbsp;❤️ a&nbsp;kávou</p>
+  </footer>
+
+  <script>document.getElementById('rok').textContent = new Date().getFullYear();</script>
+</body>
+</html>
